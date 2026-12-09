@@ -236,6 +236,18 @@ ITMS-IRIS-Rail-Track-Monitor/
 
 ---
 
+## Team EcoNova — Contributors
+
+| Member | Role | GitHub |
+| :--- | :--- | :--- |
+| **Namrata Roy** | Team Lead | — |
+| **Rick Ghosh** | Hardware–Software Integration & AI-Based Unified Dashboard | [@riCk97306](https://github.com/riCk97306) |
+| **AGENTSUBHRA007** | AI / ML & IRIS Digital Twin | [@AGENTSUBHRA007](https://github.com/AGENTSUBHRA007) |
+| **deyr2805** | AI / ML & Depth-Anything-V2 Pipeline | [@deyr2805](https://github.com/deyr2805) |
+| **rishav-13570** | Hardware Model & Prototyping | [@rishav-13570](https://github.com/rishav-13570) |
+
+---
+
 ## License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
