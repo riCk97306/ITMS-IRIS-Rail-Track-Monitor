@@ -259,3 +259,4 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
   Made with ❤️ by <strong>Team EcoNova</strong> for <strong>Smart India Hackathon 2025</strong>
 </div>
 
+
