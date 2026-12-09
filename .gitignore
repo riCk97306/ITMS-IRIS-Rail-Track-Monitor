@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime logs, recordings & generated outputs
+snapshots/
+captures/
+frames/
+depth_frames/
+results/
+deflection_log.json
+lidar_recording.json
+simulation_log.csv
+*.xlsx
+*.xml
+!*/args.yaml
+
+# Large media & model weights (>100MB GitHub limit)
+*.mp4
+*.webm
+*.avi
+*.mov
+*.pth
+Depth-Anything-V2/checkpoints/
+IndianRailways/script_model/railway_yolo11/*/weights/
+
