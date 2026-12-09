@@ -240,7 +240,7 @@ ITMS-IRIS-Rail-Track-Monitor/
 
 | Member | Role | GitHub |
 | :--- | :--- | :--- |
-| **Namrata Roy** | Team Lead | — |
+| **Namrata Roy** | Team Lead | [@namrata-gif63](https://github.com/namrata-gif63) |
 | **Rick Ghosh** | Hardware–Software Integration & AI-Based Unified Dashboard | [@riCk97306](https://github.com/riCk97306) |
 | **AGENTSUBHRA007** | AI / ML & IRIS Digital Twin | [@AGENTSUBHRA007](https://github.com/AGENTSUBHRA007) |
 | **deyr2805** | AI / ML & Depth-Anything-V2 Pipeline | [@deyr2805](https://github.com/deyr2805) |
