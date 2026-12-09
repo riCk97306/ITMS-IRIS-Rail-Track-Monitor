@@ -65,6 +65,13 @@ Physical test rig integrating STM32 microcontrollers, Hall-effect wheel encoder,
 
 ![IRIS V1.0 Hardware Prototype](docs/images/hardware_prototype.jpeg)
 
+### 6. AI Component & Defect Detection (`YOLO11`)
+Sample inference outputs from the custom-trained YOLO11 railway component model (`IndianRailways/script_model/`), detecting intact fasteners, missing/defective clips, and fishplates.
+
+| Fastener Present (`0.84` / `0.61`) | Fastener Defect (`0.85`) | Perfect Fishplate (`0.59`) |
+| :---: | :---: | :---: |
+| ![Fastener Present](docs/images/yolo_fastener_present.jpg) | ![Fastener Defect](docs/images/yolo_fastener_defect.jpg) | ![Perfect Fishplate](docs/images/yolo_fishplate.jpg) |
+
 ---
 
 ## System Architecture & Modules
